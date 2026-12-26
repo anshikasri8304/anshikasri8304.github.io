@@ -347,6 +347,8 @@
     section{padding:64px 0;}
     .log-entry{grid-template-columns:1fr; gap:6px;}
   }
+  .import-block,.terminal{overflow-wrap:anywhere;}
+  .project-body p+p{margin-top:10px;}
 </style>
 </head>
 <body>
@@ -362,7 +364,7 @@
         
         <div class="hero-top">
           <div>
-            <h1>Anshika Srivastava<br><span class="accent">Software Developer in the Making</span> building products, solving problems, growing every day.</h1>
+            <h1>Anshika Srivastava<br><span class="accent">Software engineer in the making,</span> deploying apps and keeping them running.</h1>
           </div>
           <div class="avatar-wrap reveal">
             <div class="avatar-frame">
@@ -371,12 +373,12 @@
             <span class="avatar-tag mono">@anshika</span>
           </div>
         </div>
-        <div class="sig"><span class="kw">const</span> role = <span class="str">"Aspiring Software Developer · Java · DSA · AI"</span>;</div>
-        <p class="lede">I’m a final-year Computer Science student passionate about software development and problem-solving. I build practical projects using Java, DSA, Python, JavaScript, React, and AI technologies, while continuously improving my skills to become a strong Software Developer.</p>
+        <div class="sig"><span class="kw">const</span> role = <span class="str">"Custom Software Engineer · IT Infrastructure"</span>;</div>
+        <p class="lede">I’m a final-year Computer Science student (graduating May 2027) with project experience in AWS EC2, Linux, Docker, Bash automation and health monitoring. Based in Lucknow, open to relocating to Bengaluru.</p>
         <div class="links">
           <a class="pill" href="https://github.com/anshikasri8304" target="_blank" rel="noopener">GitHub</a>
           <a class="pill" href="https://linkedin.com/in/anshika-srivastava-b7720630b" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="pill" href="https://leetcode.com/anshika8304" target="_blank" rel="noopener">LeetCode</a>
+          <a class="pill" href="https://leetcode.com/u/anshika8304/" target="_blank" rel="noopener">LeetCode</a>
         </div>
       </section>
 
@@ -385,13 +387,24 @@
         <h2 class="section-title reveal">What I've shipped</h2>
 
         <div class="project reveal">
+          <div class="project-head"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>docker-compose.yml</div>
+          <div class="project-body">
+            <h3>Sweety: Blood Glucose Tracker</h3>
+            <div class="metric">Live on AWS EC2 · 33 backend and 7 frontend tests · Oct 2025</div>
+            <p>Deployed a React, Node.js and PostgreSQL app with Docker Compose on AWS EC2 (Ubuntu), with an Elastic IP, security-group firewall and persistent storage.</p><p>Automated daily database backups and 5-minute health checks with Bash and cron. In a simulated outage the check script flagged the failure; I restored HTTP 200 and documented the drill in the README.</p>
+            <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Docker Compose</span><span class="tag">AWS EC2</span><span class="tag">Bash</span></div>
+            <div class="project-links"><a href="http://56.228.141.213:4000" target="_blank" rel="noopener">→ live demo</a> <a href="https://github.com/anshikasri8304/glucose_tracker_sweety" target="_blank" rel="noopener">→ github</a> </div>
+          </div>
+        </div>
+
+        <div class="project reveal">
           <div class="project-head"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>talentlens_ai.py</div>
           <div class="project-body">
-            <h3>TalentLens AI</h3>
-            <div class="metric">Top candidate scored 87.6% (Strong Match) — India RUNS Data & AI Challenge</div>
-            <p>A candidate-ranking system that scores 100,000+ profiles across seven weighted dimensions — skills match, title fit, career quality, availability, experience, education, and GitHub activity — to surface the strongest matches for a role.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Data Scoring</span><span class="tag">Pandas</span></div>
-            <div class="project-links"><a href="https://github.com/anshikasri8304/TalentLens-AI" target="_blank" rel="noopener">→ github</a></div>
+            <h3>TalentLens AI: Candidate Ranking System</h3>
+            <div class="metric">100,000+ profiles ranked in under 90 seconds · Mar – Apr 2026</div>
+            <p>A rule-based scoring engine in pure Python that ranks candidate profiles and automatically shortlists the top 100.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Rule-based scoring</span></div>
+            <div class="project-links"><a href="https://github.com/anshikasri8304/TalentLens-AI" target="_blank" rel="noopener">→ github</a> </div>
           </div>
         </div>
 
@@ -405,26 +418,6 @@
             <div class="project-links"><a href="https://github.com/anshikasri8304/vapi-lead-webhook" target="_blank" rel="noopener">→ github</a></div>
           </div>
         </div>
-
-        <div class="project reveal">
-          <div class="project-head"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>realtime_chat_app.js</div>
-          <div class="project-body">
-            <h3>Real-Time Chat App</h3>
-            <div class="metric">Built and shipped in under 24 hours</div>
-            <p>A full real-time messaging app with live delivery over WebSockets, built under a tight deadline and tested across devices on a local network.</p>
-            <div class="tags"><span class="tag">React</span><span class="tag">Socket.io</span><span class="tag">Express</span><span class="tag">MongoDB</span></div>
-            <div class="project-links"><a href="https://github.com/anshikasri8304/Realtime-Chat-App" target="_blank" rel="noopener">→ github</a></div>
-          </div>
-        </div>
-
-        <div class="project reveal">
-          <div class="project-head"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>stock_trading_platform.js</div>
-          <div class="project-body">
-            <h3>Stock Trading Platform</h3>
-            <p>A full-stack simulated trading platform — portfolio tracking, order flow, and live-ish pricing — deployed on AWS. First major project, and the one that set the React/Node/MongoDB stack she's built on since.</p>
-            <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">AWS</span></div>
-          </div>
-        </div>
       </section>
 
       <section id="experience">
@@ -432,20 +425,20 @@
         <h2 class="section-title reveal">Where I've worked</h2>
 
         <div class="log-entry reveal">
-          <div class="log-date">Oct 2024-July 2025</div>
+          <div class="log-date">Oct 2024 – Jul 2025</div>
           <div class="log-body">
-            <h3>Teaching Assistant</h3>
+            <h3>Teaching Assistant Intern, DSA in Java</h3>
             <div class="log-role">ApnaCollege (Jainemo Pvt. Ltd.)</div>
-            <p>Mentored 5,000+ students through DSA in Java across two consecutive tenures, resolving 787+ individual doubts with a 4.8/5 satisfaction rating.</p>
+            <p>Resolved 787 technical queries by debugging Java programs and guiding structured problem solving, earning a 4.8/5 satisfaction rating. Supported a community of 5,000+ learners in Java and data structures.</p>
           </div>
         </div>
 
         <div class="log-entry reveal">
-          <div class="log-date">June 2026-August 2026</div>
+          <div class="log-date">Jun – Jul 2026</div>
           <div class="log-body">
-            <h3>Business Planning Intern</h3>
+            <h3>Business Planning (Development) Intern</h3>
             <div class="log-role">Azisly.ai</div>
-            <p>Built a B2C CRM dashboard and worked through the RTCO framework, closing with a final panel presentation to the team.</p>
+            <p>Built a Google Sheets CRM dashboard with formula-driven KPIs, tracking 20 leads, 13 connected calls and a 35% closed-win rate. Structured a 5-domain knowledge base with AI guardrails and human verification, resolving conflicting product and pricing information. Earned an A+ internship grade.</p>
           </div>
         </div>
       </section>
@@ -454,20 +447,23 @@
         
         <h2 class="section-title reveal">What I work with</h2>
         <div class="import-block reveal">
+          <div><span class="cm"># infrastructure &amp; operations</span></div>
+          <div><span class="kw">from</span> <span class="path">infra</span> <span class="kw">import</span> <span class="names">Linux (Ubuntu, WSL2), AWS EC2, Docker, Docker Compose, security groups, health checks, database backups</span></div>
+          <br>
+          <div><span class="cm"># scripting &amp; automation</span></div>
+          <div><span class="kw">from</span> <span class="path">scripting</span> <span class="kw">import</span> <span class="names">Bash, cron, Python</span></div>
+          <br>
           <div><span class="cm"># languages</span></div>
-          <div><span class="kw">from</span> <span class="path">languages</span> <span class="kw">import</span> <span class="names">Java, Python, JavaScript</span></div>
+          <div><span class="kw">from</span> <span class="path">languages</span> <span class="kw">import</span> <span class="names">Java, Python, JavaScript, TypeScript, SQL</span></div>
           <br>
-          <div><span class="cm"># frontend</span></div>
-          <div><span class="kw">from</span> <span class="path">frontend</span> <span class="kw">import</span> <span class="names">React, Vite</span></div>
+          <div><span class="cm"># backend &amp; databases</span></div>
+          <div><span class="kw">from</span> <span class="path">backend</span> <span class="kw">import</span> <span class="names">Spring Boot, Node.js, Express.js, Spring Security, JWT, REST APIs, PostgreSQL, MongoDB, Redis</span></div>
           <br>
-          <div><span class="cm"># backend</span></div>
-          <div><span class="kw">from</span> <span class="path">backend</span> <span class="kw">import</span> <span class="names">Node, Express, Socket.io</span></div>
+          <div><span class="cm"># testing &amp; tools</span></div>
+          <div><span class="kw">from</span> <span class="path">tools</span> <span class="kw">import</span> <span class="names">Vitest, Supertest, React Testing Library, Git, GitHub, Maven, Postman</span></div>
           <br>
-          <div><span class="cm"># data &amp; infra</span></div>
-          <div><span class="kw">from</span> <span class="path">infra</span> <span class="kw">import</span> <span class="names">MongoDB, AWS</span></div>
-          <br>
-          <div><span class="cm"># ai / voice</span></div>
-          <div><span class="kw">from</span> <span class="path">ai</span> <span class="kw">import</span> <span class="names">GPT-4o, Vapi.ai, Deepgram</span></div>
+          <div><span class="cm"># core cs</span></div>
+          <div><span class="kw">from</span> <span class="path">core_cs</span> <span class="kw">import</span> <span class="names">Computer Networks, Operating Systems, DBMS, DSA, OOP</span></div>
         </div>
       </section>
 
@@ -476,7 +472,13 @@
         <h2 class="section-title reveal">Education</h2>
         <p class="edu reveal"><strong>B.Tech, Computer Science &amp; Engineering</strong><br>
         Rameshwaram Institute of Technology &amp; Management, Lucknow<br>
-        2023 – 2027 · CGPA 8.85</p>
+        Expected May 2027 · CGPA 8.85 (AKTU)</p>
+      </section>
+
+      <section id="simulations">
+        <h2 class="section-title reveal">Job simulations (Forage)</h2>
+        <p class="edu reveal"><strong>Deloitte Australia</strong> (Aug 2026): log analysis in a cybersecurity breach simulation.</p>
+        <p class="edu reveal"><strong>Commonwealth Bank</strong> (Jun 2026): extended a C#/.NET and MongoDB backend and wrote xUnit tests.</p>
       </section>
 
       <section id="contact">
@@ -487,6 +489,8 @@
           <div class="line">→ <a href="https://github.com/anshikasri8304" target="_blank" rel="noopener">github.com/anshikasri8304</a></div>
           <div class="line"><span class="prompt">anshika@portfolio</span>:~$ open --linkedin</div>
           <div class="line">→ <a href="https://linkedin.com/in/anshika-srivastava-b7720630b" target="_blank" rel="noopener">linkedin.com/in/anshika-srivastava-b7720630b</a></div>
+          <div class="line"><span class="prompt">anshika@portfolio</span>:~$ open --email</div>
+          <div class="line">→ <a href="mailto:anshika8204@gmail.com">anshika8204@gmail.com</a></div>
           <div class="line"><span class="prompt">anshika@portfolio</span>:~$ <span class="cursor"></span></div>
         </div>
       </section>
@@ -526,7 +530,7 @@
   // Reveal on scroll
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('in'); });
-  }, {threshold:0.15});
+  }, {threshold:0});
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
 
