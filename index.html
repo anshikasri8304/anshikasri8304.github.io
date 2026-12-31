@@ -3,64 +3,65 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anshika Srivastava | I keep apps running</title>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg-page:#0F172A;--bg-surface:#1E293B;--bg-elevated:#334155;--text-primary:#F4F4F4;--text-secondary:#94A3B8;--text-muted:#64748B;--accent-primary:#22D3EE;--accent-glow:rgba(34,211,238,.12);--border-subtle:rgba(100,116,139,.25);--bad:#FF6B6B}
+:root{--bg:#F3F6F4;--ink:#12211C;--soft:#47584F;--line:#CBD6D0;--up:#0F7A4A;--down:#B42318}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg-page);color:var(--text-primary);font:400 16px/1.65 Inter,system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "Source Sans 3",system-ui,sans-serif}
 .w{max-width:1060px;margin:auto;padding:0 22px}
-h1,h2,h3,.big{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15}
-h1{font-size:clamp(2.5rem,6vw,4.4rem)}
-h2{font-size:1.9rem;margin:80px 0 24px}
-a{color:var(--accent-primary);text-underline-offset:4px}
-a:focus-visible,button:focus-visible{outline:3px solid #F4F4F4;outline-offset:3px}
+h1,h2,h3,.big{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08}
+h1{font-size:clamp(2.7rem,7vw,5rem)}
+h2{font-size:clamp(2rem,4.5vw,3rem);margin:88px 0 28px}
+h3{font-size:1.35rem}
+a{color:var(--ink);text-underline-offset:4px;text-decoration-color:var(--up)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--up);outline-offset:3px}
 nav,.links{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
-nav{justify-content:space-between;padding-top:22px;padding-bottom:22px}
-.btn{background:var(--accent-primary);color:var(--bg-page);font:600 1rem Inter,sans-serif;border:0;border-radius:8px;padding:11px 20px;text-decoration:none;cursor:pointer}
-.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:center;padding-top:48px}
-.hero p{color:var(--text-secondary);margin:22px 0 28px;max-width:52ch}
-.card{background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:14px;padding:24px}
-.id{padding:12px;max-width:340px;width:100%;justify-self:end}
-.id img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
-.id p{margin:12px 6px 0}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent-primary);margin-right:8px}
-.flow{display:flex;gap:10px;align-items:center;margin:22px 0}
-.node{flex:1;text-align:center;border:2px solid var(--accent-primary);border-radius:10px;padding:14px 6px;transition:border-color .3s}
-.wire{width:28px;border-top:2px dashed var(--text-secondary)}
-.down .srv{border-color:var(--bad)}
-.log{background:#090E1A;border-radius:8px;padding:14px 16px;margin-bottom:18px;min-height:56px}
-.down .log{color:var(--bad)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.big{display:block;font-size:2rem;margin-bottom:12px}
-.card p{color:var(--text-secondary);margin-bottom:12px}
-.row{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--border-subtle)}
-.row>span,.mute{color:var(--text-secondary)}
-footer{margin-top:90px;padding:56px 0;background:var(--bg-surface)}
-footer h2{margin-top:0}
-@media(max-width:760px){.hero,.two,.row{grid-template-columns:1fr}.id{order:-1;justify-self:start;max-width:200px}.flow{flex-direction:column;align-items:stretch}.wire{width:0;height:16px;border:0;border-left:2px dashed var(--text-secondary);align-self:center}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-html{scroll-padding-top:80px}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg-surface);border-bottom:1px solid var(--border-subtle)}
-nav{padding-top:14px!important;padding-bottom:14px!important}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{justify-content:space-between;padding-top:14px;padding-bottom:14px}
 .tabs{display:flex;position:relative}
-.tabs a{position:relative;z-index:1;padding:6px 12px;color:var(--text-primary);text-decoration:none;border-radius:99px}
-.tabs a:hover{background:var(--bg-elevated)}
-.tabs a.on{color:var(--accent-primary)}
-#pill{position:absolute;top:0;bottom:0;left:0;width:0;border-radius:99px;background:var(--accent-glow);transition:transform .35s,width .35s}
-.hero{background:radial-gradient(circle at 20% 45%,var(--accent-glow),transparent 55%);padding-bottom:40px}
-.card{transition:border-color .2s,box-shadow .2s,transform .2s}
-.card:hover{border-color:var(--accent-primary);box-shadow:0 0 20px rgba(34,211,238,.1)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.tags span{background:var(--accent-glow);color:var(--accent-primary);border-radius:99px;padding:2px 12px;font-size:.85rem}
-.term{background:#090E1A;border-radius:8px;overflow:hidden;margin-bottom:18px}
-.term b{display:block;background:var(--bg-surface);border:1px solid var(--border-subtle);padding:6px 16px;font-size:.85rem;color:var(--text-secondary)}
-.term .log{margin:0}
-.mag{display:inline-block;transition:transform .2s}
+.tabs a{position:relative;z-index:1;padding:6px 12px;text-decoration:none}
+.tabs a.on{color:var(--up)}
+#pill{position:absolute;bottom:0;left:0;width:0;height:3px;background:var(--up);transition:transform .35s,width .35s}
+.btn{display:inline-block;background:var(--ink);color:#fff;font:600 1rem "Source Sans 3",sans-serif;border:0;border-radius:6px;padding:11px 20px;text-decoration:none;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:center;padding-top:64px}
+.hero p{color:var(--soft);margin:22px 0 28px;max-width:52ch}
+.id{max-width:320px;width:100%;justify-self:end}
+.id img{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:center top;border-radius:50%}
+.id{text-align:center}
+.id p{margin-top:10px;color:var(--soft)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--up);margin-right:8px}
+.feature{background:var(--ink);color:#F3F6F4;margin-top:88px;padding:72px 0}
+.feature h2{margin-top:0}
+.feature a{color:#F3F6F4}
+.feature .btn{background:#F3F6F4;color:var(--ink)}
+.mute{color:var(--soft)}
+.feature .mute{color:#B7C7BF}
+figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+figcaption{font-size:.95rem;margin-top:8px;opacity:.8}
+.shots{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:start;margin:28px 0 36px}
+.flow{display:flex;gap:10px;align-items:center;margin:22px 0}
+.node{flex:1;text-align:center;border:2px solid #4FD694;border-radius:8px;padding:14px 6px;transition:border-color .3s}
+.wire{width:28px;border-top:2px dashed #B7C7BF}
+.down .srv{border-color:#FF7A6E}
+.term{background:#0A1410;border-radius:8px;margin-bottom:18px;padding:12px 16px}
+.log{min-height:28px;color:#4FD694}
+.down .log{color:#FF7A6E}
+.tags{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0;font-weight:600;font-size:.95rem}
+.work{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:start;padding:36px 0;border-top:1px solid var(--line)}
+.work p{color:var(--soft);margin-bottom:12px}
+.big{display:block;font-size:2.4rem;margin-bottom:10px;color:var(--up)}
+.pair{display:grid;gap:18px}
+.row{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.row>span{color:var(--soft)}
+footer{margin-top:88px;padding:56px 0;border-top:3px solid var(--up)}
+footer h2{margin-top:0}
+.mag{transition:transform .2s}
 #break{position:relative;overflow:hidden;min-width:220px}
-#break i{position:absolute;inset:0;background:rgba(15,23,42,.22);transform:scaleX(0);transform-origin:left}
+#break i{position:absolute;inset:0;background:rgba(15,122,74,.2);transform:scaleX(0);transform-origin:left}
 #break span{position:relative}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:760px){.hero,.shots,.work,.row{grid-template-columns:1fr}.id{order:-1;justify-self:start;max-width:200px}.flow{flex-direction:column;align-items:stretch}.wire{width:0;height:16px;border:0;border-left:2px dashed #B7C7BF;align-self:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
@@ -70,26 +71,30 @@ nav{padding-top:14px!important;padding-bottom:14px!important}
 <div>
 <h1>I deploy apps and keep them running.</h1>
 <p>I like the part after the code works: putting it online and making sure it stays there. I'm finishing my Computer Science degree in Lucknow and looking for a software engineering role.</p>
-<div class="links"><a class="btn mag" href="#work">View my projects</a><a href="https://github.com/anshikasri8304">GitHub</a><a href="https://linkedin.com/in/anshika-srivastava-b7720630b">LinkedIn</a><a href="https://leetcode.com/u/anshika8304/">LeetCode</a></div>
+<div class="links"><a class="btn mag" href="#work">View my projects</a><a href="https://github.com/anshikasri8304">GitHub</a><a href="https://linkedin.com/in/anshika-srivastava-b7720630b">LinkedIn</a><a href="https://leetcode.com/u/anshika8304/">LeetCode</a><!-- Upload resume.pdf, then remove these comment marks: <a href="resume.pdf">Download resume</a> --></div>
 </div>
-<div class="card id"><img src="my%20photo.jpeg" alt="Anshika Srivastava"><p><span class="dot"></span>Open to work</p><p class="mute">Graduating May 2027. Open to remote roles and relocation anywhere.</p></div>
+<div class="card id"><img src="my%20photo.jpeg" alt="Anshika Srivastava"><p><span class="dot"></span>Open to work</p><p>Graduating May 2027. Open to remote roles and relocation anywhere.</p></div>
 </header>
 
-<main class="w">
+<main>
+<section class="feature"><div class="w">
 <h2 id="work">Sweety, my live blood sugar tracker</h2>
-<div class="card" id="sys">
+<div class="shots"><figure><img src="sweety-reports.jpg" alt="Sweety monthly report with highest, lowest and average glucose and a line chart" loading="lazy"><figcaption>Monthly report, shown with demo data</figcaption></figure><figure><img src="sweety-readings.jpg" alt="Sweety form for adding a reading above a table of readings" loading="lazy"><figcaption>Adding and editing readings</figcaption></figure></div>
+<div id="sys">
 <p>It runs on AWS. I broke it on purpose to see if my checks would notice. They did. Try a replay of that drill.</p>
 <div class="flow"><div class="node">You</div><i class="wire"></i><div class="node srv">React</div><i class="wire"></i><div class="node srv">Node.js</div><i class="wire"></i><div class="node srv">PostgreSQL</div></div>
 <div class="term"><b>health check</b><div class="log" id="log" aria-live="polite">All good. A health check runs every 5 minutes.</div></div>
 <div class="links"><button class="btn" id="break" type="button"><i></i><span>Simulate outage</span></button><a href="http://56.228.141.213:4000">Open the live app</a><a href="https://github.com/anshikasri8304/glucose_tracker_sweety">Read the code</a></div>
 <p class="mute" style="margin:16px 0 0">Packed with Docker Compose on an EC2 server, backed up daily, with 40 tests across front and back end. This diagram is a replay, not live monitoring.</p><div class="tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span><span>AWS</span><span>Bash</span></div>
 </div>
+</div></section>
+<div class="w">
 
 <h2>Other things I've built</h2>
-<div class="two">
-<article class="card"><span class="big">100,000+ profiles</span><h3>TalentLens</h3><div class="tags"><span>Python</span></div><p>Nobody wants to sort that many candidates by hand. My Python scoring rules pick the top 100 in under 90 seconds.</p><a href="https://github.com/anshikasri8304/TalentLens-AI">Read the code</a></article>
-<article class="card"><span class="big">Hindi + Hinglish</span><h3>Priya</h3><div class="tags"><span>Vapi.ai</span><span>GPT-4o</span><span>Deepgram</span><span>Node.js</span></div><p>A voice agent that talks property sales the way people really speak, then notes each lead in a Google Sheet.</p><a href="https://github.com/anshikasri8304/vapi-lead-webhook">Read the code</a></article>
-</div>
+<article class="work"><div><span class="big">100,000+ profiles</span><h3>TalentLens</h3><div class="tags"><span>Python</span></div><p>Nobody wants to sort that many candidates by hand. My Python scoring rules pick the top 100 in under 90 seconds.</p><a href="https://github.com/anshikasri8304/TalentLens-AI">Read the code</a></div>
+<figure><img src="talentlens-run.jpg" alt="Terminal output showing 100,000 candidates scored and the top matches" loading="lazy"><figcaption>A real run of the ranker</figcaption></figure></article>
+<article class="work"><div><span class="big">Hindi + Hinglish</span><h3>Priya</h3><div class="tags"><span>Vapi.ai</span><span>GPT-4o</span><span>Deepgram</span><span>Node.js</span></div><p>A voice agent that talks property sales the way people really speak, then notes each lead in a Google Sheet.</p><a href="https://github.com/anshikasri8304/vapi-lead-webhook">Read the code</a></div>
+<div class="pair"><figure><img src="priya-call.jpg" alt="Vapi test call with the Priya lead qualifier" loading="lazy"><figcaption>Setup and test call in Vapi</figcaption></figure><figure><img src="priya-leads.jpg" alt="Sheet columns for location, property type, budget, purpose and timeline" loading="lazy"><figcaption>Lead details saved to the sheet</figcaption></figure></div></article>
 
 <h2 id="exp">Where I've been useful</h2>
 <div class="row"><span>Oct 2024 to Jul 2025</span><div><h3>Teaching assistant, ApnaCollege (Jainemo)</h3><p>I helped learners get unstuck in Java and DSA: 787 queries in a community of 5,000+, rated 4.8 out of 5.</p></div></div>
@@ -101,8 +106,12 @@ nav{padding-top:14px!important;padding-bottom:14px!important}
 <div class="row"><span>Storing</span><div>PostgreSQL, MongoDB, Redis, SQL</div></div>
 <div class="row"><span>Checking</span><div>Vitest, Supertest, React Testing Library, Postman, Git</div></div>
 
+<h2>Problem solving</h2>
+<p>150+ data structures and algorithms problems solved. <a href="https://leetcode.com/u/anshika8304/">See my LeetCode</a></p>
+
 <h2>Studies</h2>
 <p>B.Tech in Computer Science at RITM Lucknow (AKTU), CGPA 8.85. On the side, I tried Forage job simulations from Deloitte (reading logs after a breach) and Commonwealth Bank (adding to a .NET backend).</p>
+</div>
 </main>
 
 <footer id="contact"><div class="w"><h2>Need someone who checks it still works?</h2><div class="links"><a class="btn mag" href="mailto:anshika8204@gmail.com">Email me</a><span>anshika8204@gmail.com</span></div></div></footer>
